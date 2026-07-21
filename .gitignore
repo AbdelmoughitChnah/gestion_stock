@@ -1,0 +1,5 @@
+.env
+storage/logs/*.log
+storage/exports/*.csv
+assets/images/produits/*
+!assets/images/produits/.gitkeep
